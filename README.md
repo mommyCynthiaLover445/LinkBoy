@@ -13,3 +13,5 @@ The workspace roadmap, development instructions, milestone tracker, and session 
 Use the `develop` branch for integration work. Start focused work on a `feature/*` or `experiment/*` branch. The `main` branch holds the reviewed baseline and will hold release-tested versions once the application is runnable.
 
 Use ordinary Windows CMD or PowerShell for Git and frontend tooling, MSYS2 UCRT64 for native C/C++, and a dedicated Emscripten CMD session for WebAssembly builds.
+
+See the [Windows development guide](docs/setup/windows-environment.md) for tool versions and setup checks.

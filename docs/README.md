@@ -1,3 +1,5 @@
 # Development documentation
 
-This directory is for setup guides, architecture decisions, experiment results, and manual test procedures as the project develops. The Windows setup guide is scheduled for M0.5.
+- [Windows development setup](setup/windows-environment.md) covers terminal roles, verified versions, Emscripten, and repository checks.
+
+Architecture decisions, experiment results, and manual test procedures will be added as the project develops.
